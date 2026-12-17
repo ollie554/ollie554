@@ -8,7 +8,7 @@ Commercial analytics and contract operations professional with over four years o
 
 My professional experience includes supporting the NHS Supply Chain Diabetes Framework, valued at approximately £100 million over its initial two-year term.
 
-I have completed all assessments for an MBA in Big Data Analytics at Wrexham University. My dissertation research focused on business adoption of AI-supported decision-making.
+I hold an MBA in Big Data (Merit) from Wrexham University. My dissertation research focused on organisational trust in and adoption of AI-supported decision-making.
 
 My interests lie at the intersection of commercial strategy, business intelligence, data analytics and responsible AI adoption.
 
